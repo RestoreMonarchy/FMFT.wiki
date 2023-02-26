@@ -11,7 +11,7 @@ cd /opt/mssql-tools/bin
 
 Connect to sql server instance and enter the password
 ```
-sqlcmd -S localhost -U sa
+./sqlcmd -S localhost -U sa
 ```
 The password might be defined in your `docker-compose.override.yml` file
 
