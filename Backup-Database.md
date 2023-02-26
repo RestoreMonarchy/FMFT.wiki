@@ -31,7 +31,7 @@ cd /srv/fmft-master/backups/mssql-server
 
 Zip and remove the backup file
 ```
-zip fmft-database.zip fmft-database.bak
+zip fmft-database.bak fmft-database.zip
 rm fmft-database.bak
 ```
 
